@@ -10,6 +10,7 @@ Welcome to the conference wiki!
 
 * **[Code of Conduct](http://confcodeofconduct.com/)**: rules on how to behave at the conference
 * **[[whoami]]**: Attending? Feel free to introduce yourself.
+* **[[Location]]**: Where to park? Which public transport station?
 
 ### Credits
 
