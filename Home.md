@@ -9,6 +9,7 @@ Welcome to the conference wiki!
 ### Conference
 
 * **[Code of Conduct](http://confcodeofconduct.com/)**: rules on how to behave at the conference
+* **[Chatham House Rule](http://www.chathamhouse.org/about/chatham-house-rule)**: providing anonymity and encouraging openness
 * **[[whoami]]**: Attending? Feel free to introduce yourself.
 * **[[Location]]**: Where to park? Which public transport station?
 
