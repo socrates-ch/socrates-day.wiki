@@ -1,5 +1,7 @@
 Welcome to the conference wiki!
 
+* **Hashtag:** [#socratesday_ch](https://twitter.com/hashtag/socratesday_ch) (case-insensitive)
+
 ### Contacts
 
 * **[[Contact]]:** For any problems during your stay, please contact the organisers
