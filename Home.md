@@ -4,7 +4,7 @@ Welcome to the conference wiki!
 
 ### Contacts
 
-## In case of any problems, please contact the organisers:
+#### In case of any problems, please contact the organisers:
 
 Twitter: [@SoCraTesDay_CH](https://twitter.com/SoCraTesDay_CH)
 
