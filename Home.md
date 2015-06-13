@@ -18,7 +18,8 @@ Twitter: [@SoCraTesDay_CH](https://twitter.com/SoCraTesDay_CH)
 * **[Chatham House Rule](http://www.chathamhouse.org/about/chatham-house-rule)**: providing anonymity and encouraging openness
 * **[[whoami]]**: Attending? Feel free to introduce yourself.
 * **[[Location]]**: Where to park? Which public transport station?
-* **[[Session Incubation]]:** come up with cool ideas for the conference
+* **[[Session Incubation]]**: come up with cool ideas for the conference
+* **[[Law and Rules]]**: get bored during a session, nothing to say during a session, session is not as expected, want to look into another session...
 
 ### Credits
 
