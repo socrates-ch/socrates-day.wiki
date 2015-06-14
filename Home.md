@@ -9,7 +9,7 @@ Welcome to the conference wiki!
 Twitter: [@SoCraTesDay_CH](https://twitter.com/SoCraTesDay_CH)
 
 **You can also reach them on their individual Twitter handles
-* [Geza Mihala](https://twitter.com/infinitary)
+* [Geza Mihala](https://twitter.com/infinitary) - Phone: +41 (0) 76 234 25 44
 * [Oliver Nautsch](https://twitter.com/ollispieps) - Phone: +41 (0) 79 415 18 40
 
 ### Conference
