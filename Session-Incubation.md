@@ -2,6 +2,16 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 
 ## Session Ideas
 
+### 3 days SoCraTes in 2016 ?
+
+* Hosted by [Geza Mihala](https://twitter.com/infinitary) and [Oliver Nautsch](https://twitter.com/ollispieps) 
+
+This will be a discussion about the possibility to organise a 3 days socractes event link in DE, UK, BE and FR? Who wants to help? Where can we do this? How to find sponsors? ...
+
+We can share our experiences from other SoCraTes-Events.
+
+**Interested:** 
+
 ### EXAMPLE 
 
 *Hosted by [Your Name](https://twitter.com/yourname)*
