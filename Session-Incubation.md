@@ -12,6 +12,22 @@ We can share our experiences from other SoCraTes-Events.
 
 **Interested:** 
 
+### A real world Architecture needs your help 
+
+*Hosted by [Patrick Baumgartner](https://twitter.com/patbaumgartner)*
+
+Its time to work on something real! The format "Real World Architecture" starts with a known system architecture and will be taken several steps further.
+
+The attendees will be split into small groups. The teams discover, discuss and work on the system with some pre-defined requirements. The created solution will be sketched and presented.
+
+Btw. we will work with the C4 model created by [Simon Brown](http://www.codingthearchitecture.com/2014/08/24/c4_model_poster.html).
+
+**Interested:** 
+
+
+---
+
+
 ### EXAMPLE 
 
 *Hosted by [Your Name](https://twitter.com/yourname)*
