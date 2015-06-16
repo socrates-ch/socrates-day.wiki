@@ -22,7 +22,7 @@ The attendees will be split into small groups. The teams discover, discuss and w
 
 Btw. we will work with the C4 model created by [Simon Brown](http://www.codingthearchitecture.com/2014/08/24/c4_model_poster.html).
 
-**Interested:** [Franziksa](https://twitter.com/singsalad) 
+**Interested:** [Franziksa](https://twitter.com/singsalad), [Gabriele Tondi](https://twitter.com/racingDeveloper)
 
 ### Mob Programming: Refactoring legacy code
 
@@ -30,7 +30,7 @@ Btw. we will work with the C4 model created by [Simon Brown](http://www.codingth
 
 We will refactor the [Gilded Rose Kata](https://github.com/emilybache/GildedRose-Refactoring-Kata) together and hopefully learn from each other. I especially invite beginners to join!
 
-**Interested:** 
+**Interested:** [Gabriele Tondi](https://twitter.com/racingDeveloper)
 ---
 
 
