@@ -31,6 +31,8 @@ Btw. we will work with the C4 model created by [Simon Brown](http://www.codingth
 We will refactor the [Gilded Rose Kata](https://github.com/emilybache/GildedRose-Refactoring-Kata) together and hopefully learn from each other. I especially invite beginners to join!
 
 **Interested:** [Gabriele Tondi](https://twitter.com/racingDeveloper)
+
+
 ---
 
 
