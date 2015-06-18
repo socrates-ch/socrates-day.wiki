@@ -32,7 +32,13 @@ We will refactor the [Gilded Rose Kata](https://github.com/emilybache/GildedRose
 
 **Interested:** [Gabriele Tondi](https://twitter.com/racingDeveloper), [Geza Mihala](https://twitter.com/infinitary)
 
+### Docker hands on
 
+*Hosted by [Oliver Nautsch](https://twitter.com/ollispieps)* 
+
+Let's share our experiences with [Docker](https://www.docker.com/). If you want to have a initial installation, questions about set up project, try docker swarm ( I personally never used it, but want to try ), then join the session.
+
+**Interested:** 
 ---
 
 
