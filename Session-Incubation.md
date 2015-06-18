@@ -36,7 +36,7 @@ We will refactor the [Gilded Rose Kata](https://github.com/emilybache/GildedRose
 
 *Hosted by [Oliver Nautsch](https://twitter.com/ollispieps)* 
 
-Let's share our experiences with [Docker](https://www.docker.com/). If you want to have a initial installation, questions about set up project, try docker swarm ( I personally never used it, but want to try ), then join the session.
+Let's share our experiences with [Docker](https://www.docker.com/). If you want to have a initial installation, questions about how to set up a project, try docker swarm ( I personally never used it, but want to try ), then join the session.
 
 **Interested:** 
 
