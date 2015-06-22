@@ -19,7 +19,7 @@ Twitter: [@SoCraTesDay_CH](https://twitter.com/SoCraTesDay_CH)
 * **[[whoami]]**: Attending? Feel free to introduce yourself.
 * **[[Location]]**: Where to park? Which public transport station?
 * **[[Session Incubation]]**: come up with cool ideas for the conference
-* **[[Law and Rules]]**: what to do and why
+* **[[Law and Rules]]**: what to do and why, how to learn and contribute
 * **[[Blog Posts]]**: please link your blog posts, image libraries here
 
 ### Credits
