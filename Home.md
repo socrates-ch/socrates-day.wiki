@@ -19,8 +19,8 @@ Twitter: [@SoCraTesDay_CH](https://twitter.com/SoCraTesDay_CH)
 * **[[whoami]]**: Attending? Feel free to introduce yourself.
 * **[[Location]]**: Where to park? Which public transport station?
 * **[[Session Incubation]]**: come up with cool ideas for the conference
-* **[[Law and Rules]]**: get bored during a session, nothing to say during a session, session is not as expected, want to look into another session... just find a place to learn or share.
-* **[[Blog Posts]]**: please link your blog posts, image libraries or the like here
+* **[[Law and Rules]]**: what to do and why
+* **[[Blog Posts]]**: please link your blog posts, image libraries here
 
 ### Credits
 
