@@ -1,4 +1,4 @@
-# SoCraTes Day 2014
+# SoCraTes Day Switzerland 2015
 ## Blog Posts
  * [Testing the Impossible](http://blog.pdark.de/2015/06/21/socrates-day-testing-the-impossible/) - a transcript by [Philmann Dark](http://blog.pdark.de/about)
  * [Developer Testing Practises](https://github.com/dkoller/testing-practices) - a mindmap by [Daniel Koller](https://twitter.com/dkoller82)
