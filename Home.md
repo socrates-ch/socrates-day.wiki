@@ -8,6 +8,8 @@ If you are interested in helping organise SoCraTes Switzerland 2016, contact us:
 * Geza Mihala: [@infinitary](https://twitter.com/infinitary), +41 (0) 76 234 25 44
 * Oliver Nautsch: [@ollispieps](https://twitter.com/ollispieps), +41 (0) 79 415 18 40
 
+As a note, at the conference, 14 people voted for a single-day event and 26 for a three-day one. We're considering our options, do let us know what you think.
+
 ### Conference
 
 * **[Code of Conduct](http://confcodeofconduct.com/)**: rules on how to behave at the conference
