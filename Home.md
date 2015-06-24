@@ -4,11 +4,9 @@ Welcome to the conference wiki!
 
 ### Contacts
 
-#### In case of any problems, please contact the organisers:
+If you are interested in helping organise SoCraTes Switzerland 2016, contact us:
 
-Twitter: [@SoCraTesDay_CH](https://twitter.com/SoCraTesDay_CH)
-
-**You can also reach them on their individual Twitter handles
+* [@SoCraTesDay_CH](https://twitter.com/SoCraTesDay_CH)
 * Geza Mihala: [@infinitary](https://twitter.com/infinitary), +41 (0) 76 234 25 44
 * Oliver Nautsch: [@ollispieps](https://twitter.com/ollispieps), +41 (0) 79 415 18 40
 
