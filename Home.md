@@ -1,4 +1,4 @@
-Welcome to the SoCraTes Switzerland wiki!
+Welcome to the [SoCraTes Day Switzerland](http://socrates-day.ch) wiki!
 
 ### Contacts
 
