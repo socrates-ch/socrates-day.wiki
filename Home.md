@@ -1,6 +1,4 @@
-Welcome to the conference wiki!
-
-* **Hashtag:** [#socratesday_ch](https://twitter.com/hashtag/socratesday_ch) (case-insensitive)
+Welcome to the SoCraTes Switzerland wiki!
 
 ### Contacts
 
@@ -19,13 +17,10 @@ If you are interested in helping organise SoCraTes Switzerland 2016, contact us:
 * **[[Session Incubation]]**: come up with cool ideas for the conference
 * **[[Law and Rules]]**: what to do and why, how to learn and contribute
 * **[[Blog Posts]]**: please link your blog posts, image libraries here
+* **Hashtag:** [#socratesday_ch](https://twitter.com/hashtag/socratesday_ch) (case-insensitive)
+
 
 ### Credits
 
 * [SoCraTes Germany](https://www.socrates-conference.de/)
 * [SoCraTes UK](http://socratesuk.org/)
-
-
-
-
-
