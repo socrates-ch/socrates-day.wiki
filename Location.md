@@ -11,3 +11,29 @@
 ### Parking
 
 * [City Parking](http://www.cityparkingzuerich.ch/) 40CHF per day
+
+### Collection of possible venues for 2016
+
+#### thanks to Patrick
+
+http://www.herzberg.org/ 
+
+http://www.abzspiez.ch/denkart-tagen-seminar.html 
+
+http://www.appenberg.ch/seminare.html 
+
+http://www.seminarhotelgerzensee.ch/ 
+
+http://www.seminarhitzkirch.ch/de/Startseite
+ 
+http://www.propstei.ch/
+
+Sinnvoll Gastro: Ist zwar in der Zentralschweiz, aber die meisten Betriebe sind in ca. einer Stunde erreichbar plus hat sich die Sinnvoll Gastro als ein kreatives und innovatives Unternehmen etabliert. Sehr empfehlen kann ich dir das Hotel Wetterhorn am Hasliberg. http://www.wetterhorn-hasliberg.ch
+
+Walensee Resort: Appartments und Hotelzimmer zum Mieten, div. seperate Häuser und Wohnung in denen man auch Workshops durchführen könnte, Restaurants, Bar, grosser Aussenbereich:http://www.resortwalensee.com/CH/appartments_-_hotel.html
+
+Valbella Inn: Resort mit mehreren Häusern. Für Seminare/Events je nach Verfügbarkeit auch möglich die gesamten Häuser für eine Gruppe zu reservieren. http://www.valbellainn.ch/
+
+http://www.grimselwelt.ch/grimselhotels/grimsel-hospiz
+
+http://www.schlossueberstorf.ch/de/tagungen/
