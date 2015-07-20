@@ -44,6 +44,8 @@ http://www.boldern.ch/
 
 http://www.klosterkappel.ch/de
 
+http://www.seminarhaeuser.ch/ (Metasuche)
+
 ## Kriterien für Auswahl
 
 - Platz fuer 45-65 Personen
