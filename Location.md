@@ -44,3 +44,8 @@ http://www.boldern.ch/
 
 http://www.klosterkappel.ch/de
 
+## Kriterien für Auswahl
+
+- Platz fuer 45-65 Personen
+- WLAN
+- min. 4 Räume + 1 grosser Raum für Versammlung
