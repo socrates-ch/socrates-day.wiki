@@ -48,6 +48,11 @@ http://www.seminarhaeuser.ch/ (Metasuche)
 
 ## Kriterien für Auswahl
 
-- Platz fuer 45-65 Personen
+- Platz fuer 45-65 Personen (Einzel und Doppelzimmer)
 - WLAN
 - min. 4 Räume + 1 grosser Raum für Versammlung
+- Verpflegung muss im Haus sein
+
+### NTH
+
+- Bar für den Abend
