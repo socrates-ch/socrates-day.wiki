@@ -37,3 +37,10 @@ Valbella Inn: Resort mit mehreren Häusern. Für Seminare/Events je nach Verfüg
 http://www.grimselwelt.ch/grimselhotels/grimsel-hospiz
 
 http://www.schlossueberstorf.ch/de/tagungen/
+
+#### from Ollin
+
+http://www.boldern.ch/
+
+http://www.klosterkappel.ch/de
+
