@@ -56,3 +56,5 @@ http://www.seminarhaeuser.ch/ (Metasuche)
 ### NTH
 
 - Bar für den Abend
+- Im Grünen
+- Alternativen gewünscht z.B. Bowling / Wandern / etc.
