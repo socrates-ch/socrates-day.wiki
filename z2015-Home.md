@@ -14,7 +14,7 @@ As a note, at the conference, 14 people voted for a single-day, and 26 for a thr
 
 * **[Code of Conduct](http://confcodeofconduct.com/)**: rules on how to behave at the conference
 * **[Chatham House Rule](http://www.chathamhouse.org/about/chatham-house-rule)**: providing anonymity and encouraging openness
-* **[[whoami]]**: Attending? Feel free to introduce yourself.
+* **[[z2015 whoami]]**: Attending? Feel free to introduce yourself.
 * **[[z2015 Location]]**: Where to park? Which public transport station?
 * **[[Session Incubation]]**: come up with cool ideas for the conference
 * **[[Law and Rules]]**: what to do and why, how to learn and contribute
