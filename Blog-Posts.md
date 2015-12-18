@@ -6,7 +6,3 @@
 ## Photos
  * one
  * two
-
- ---
-
- Older
