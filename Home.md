@@ -1,6 +1,6 @@
 Welcome to the [SoCraTes Day Switzerland](http://socrates-day.ch) wiki!
 
-2015-06-17
+Zurich, 2016-05-17, [[Digicomp Academy AG Limmatstrasse 50, 8005 Zürich|Location]]
 
 ### Contacts
 
