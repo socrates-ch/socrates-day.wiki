@@ -21,6 +21,8 @@ As a note, at the conference, 14 people voted for a single-day, and 26 for a thr
 * **[[Blog Posts]]**: please link your blog posts, image libraries here
 * **Hashtag:** [#socratesday_ch](https://twitter.com/hashtag/socratesday_ch) (case-insensitive)
 
+### Todo
+ * Marker, Stifte, Paper, Klebezettel - Oliver
 
 ### Credits
 
