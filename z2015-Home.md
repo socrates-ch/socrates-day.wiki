@@ -16,8 +16,8 @@ As a note, at the conference, 14 people voted for a single-day, and 26 for a thr
 * **[Chatham House Rule](http://www.chathamhouse.org/about/chatham-house-rule)**: providing anonymity and encouraging openness
 * **[[z2015 whoami]]**: Attending? Feel free to introduce yourself.
 * **[[z2015 Location]]**: Where to park? Which public transport station?
-* **[[Session Incubation]]**: come up with cool ideas for the conference
-* **[[Law and Rules]]**: what to do and why, how to learn and contribute
+* **[[z2015 Session Incubation]]**: come up with cool ideas for the conference
+* **[[z2015 Law and Rules]]**: what to do and why, how to learn and contribute
 * **[[z2015 Blog Posts]]**: please link your blog posts, image libraries here
 * **Hashtag:** [#socratesday_ch](https://twitter.com/hashtag/socratesday_ch) (case-insensitive)
 
