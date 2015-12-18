@@ -1,5 +1,7 @@
 Welcome to the [SoCraTes Day Switzerland](http://socrates-day.ch) wiki!
 
+2015-06-17
+
 ### Contacts
 
 If you are interested in helping organise SoCraTes Switzerland 2016, contact us:
