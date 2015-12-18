@@ -1,0 +1,28 @@
+Welcome to the [SoCraTes Day Switzerland](http://socrates-day.ch) wiki!
+
+### Contacts
+
+If you are interested in helping organise SoCraTes Switzerland 2016, contact us:
+
+* [@SoCraTesDay_CH](https://twitter.com/SoCraTesDay_CH)
+* Geza Mihala: [@infinitary](https://twitter.com/infinitary), +41 (0) 76 234 25 44
+* Oliver Nautsch: [@ollispieps](https://twitter.com/ollispieps), +41 (0) 79 415 18 40
+
+As a note, at the conference, 14 people voted for a single-day, and 26 for a three-day conference. We're considering our options, do let us know what you think.
+
+### Conference
+
+* **[Code of Conduct](http://confcodeofconduct.com/)**: rules on how to behave at the conference
+* **[Chatham House Rule](http://www.chathamhouse.org/about/chatham-house-rule)**: providing anonymity and encouraging openness
+* **[[whoami]]**: Attending? Feel free to introduce yourself.
+* **[[Location]]**: Where to park? Which public transport station?
+* **[[Session Incubation]]**: come up with cool ideas for the conference
+* **[[Law and Rules]]**: what to do and why, how to learn and contribute
+* **[[Blog Posts]]**: please link your blog posts, image libraries here
+* **Hashtag:** [#socratesday_ch](https://twitter.com/hashtag/socratesday_ch) (case-insensitive)
+
+
+### Credits
+
+* [SoCraTes Germany](https://www.socrates-conference.de/)
+* [SoCraTes UK](http://socratesuk.org/)

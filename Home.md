@@ -28,3 +28,9 @@ As a note, at the conference, 14 people voted for a single-day, and 26 for a thr
 
 * [SoCraTes Germany](https://www.socrates-conference.de/)
 * [SoCraTes UK](http://socratesuk.org/)
+
+---
+
+# Previous years
+
+* [[2015|v2015/home]]
