@@ -18,7 +18,7 @@ As a note, at the conference, 14 people voted for a single-day, and 26 for a thr
 * **[[Location]]**: Where to park? Which public transport station?
 * **[[Session Incubation]]**: come up with cool ideas for the conference
 * **[[Law and Rules]]**: what to do and why, how to learn and contribute
-* **[[Blog Posts]]**: please link your blog posts, image libraries here
+* **[[z2015 Blog Posts]]**: please link your blog posts, image libraries here
 * **Hashtag:** [#socratesday_ch](https://twitter.com/hashtag/socratesday_ch) (case-insensitive)
 
 
