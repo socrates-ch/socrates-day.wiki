@@ -8,4 +8,4 @@
 
 ### Parking
 
-* Check out these [nearby public car parks](http://map.search.ch/Z%C3%BCrich,Museum-f%C3%BCr-Gestaltung-Station-Stop?poi=parkhaus)?
+* Check out these [nearby public car parks](http://map.search.ch/Z%C3%BCrich,Museum-f%C3%BCr-Gestaltung-Station-Stop?poi=parkhaus).
