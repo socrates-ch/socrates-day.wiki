@@ -25,6 +25,14 @@ As a note, at the conference, 14 people voted for a single-day, and 26 for a thr
 
 ### Todo
  * Marker, Stifte, Paper, Klebezettel - Oliver
+ * Mailings:
+   ** Coders Only: Geza
+   ** Meetup Coders Only: Geza:
+   ** Twitter: Geza
+   ** Software Craftsmanship Zurich fragen/informatieren: Geza
+   ** jug.ch: Oliver
+   ** hackergarten: Oliver
+
 
 ### Credits
 
