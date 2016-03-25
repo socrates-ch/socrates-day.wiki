@@ -10,7 +10,7 @@ If you are interested in helping organise SoCraTes Switzerland 2016, contact us:
 * Geza Mihala: [@infinitary](https://twitter.com/infinitary), +41 (0) 76 234 25 44
 * Oliver Nautsch: [@ollispieps](https://twitter.com/ollispieps), +41 (0) 79 415 18 40
 
-As a note, at the conference, 14 people voted for a single-day, and 26 for a three-day conference. We're considering our options, do let us know what you think.
+As a note, at the conference, 14 people voted for a single-day, and 26 for a three-day conference. However, organising a three day conference needs a lot more preparation, so we opted for a single day event in the secon year as well. As for 2017, we're considering our options, do let us know what you think, feel free to join us and help organising.
 
 ### Conference
 
