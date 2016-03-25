@@ -14,25 +14,24 @@ As a note, at the conference, 14 people voted for a single-day, and 26 for a thr
 
 ### Conference
 
+* **[[Location]]**: Where to park? Which public transport station?
+* **[[whoami]]**: Attending? Feel free to introduce yourself.
+* **[[Session Incubation]]**: come up with cool ideas for the conference
+* **[[Blog Posts]]**: please link your blog posts, image libraries here
+* **[[Law and Rules]]**: what to do and why, how to learn and contribute
 * **[Code of Conduct](http://confcodeofconduct.com/)**: rules on how to behave at the conference
 * **[Chatham House Rule](http://www.chathamhouse.org/about/chatham-house-rule)**: providing anonymity and encouraging openness
-* **[[whoami]]**: Attending? Feel free to introduce yourself.
-* **[[Location]]**: Where to park? Which public transport station?
-* **[[Session Incubation]]**: come up with cool ideas for the conference
-* **[[Law and Rules]]**: what to do and why, how to learn and contribute
-* **[[Blog Posts]]**: please link your blog posts, image libraries here
 * **Hashtag:** [#socratesday_ch](https://twitter.com/hashtag/socratesday_ch) (case-insensitive)
 
 ### Todo
  * Marker, Stifte, Paper, Klebezettel - Oliver
  * Mailings:
-   * Coders Only: Geza
-   * Meetup Coders Only: Geza:
-   * Twitter: Geza
-   * Software Craftsmanship Zurich fragen/informatieren: Geza
-   * jug.ch: Oliver
-   * hackergarten: Oliver
-
+   * Coders Only Mailing List: Geza, 26.03
+   * Twitter Coders Only: Geza, 29.03
+   * Meetup Coders Only: Geza, 29.03
+   * Meetup Software Craftsmanship: Patrick (Geza), nach 31.03
+   * jug.ch: Oliver, nach 04.04
+   * hackergarten: Oliver, nach 04.04
 
 ### Credits
 
