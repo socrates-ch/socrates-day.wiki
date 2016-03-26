@@ -35,11 +35,6 @@ As a note, at the conference in 2015, 14 people voted for a single-day, and 26 f
    * Hackergarten: Oliver, nach 04.04
    * LinkedIn: Geza und Oliver, nach 11.04
 
-### Credits
-
-* [SoCraTes Germany](https://www.socrates-conference.de/)
-* [SoCraTes UK](http://socratesuk.org/)
-
 ---
 
 # Previous years
