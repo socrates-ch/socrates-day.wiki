@@ -33,7 +33,7 @@ As a note, at the conference in 2015, 14 people voted for a single-day, and 26 f
    * Meetup Software Craftsmanship: Patrick (Geza), nach 31.03
    * jug.ch: Oliver, nach 04.04
    * Hackergarten: Oliver, nach 04.04
-   * LinkedIn: Geza und Oliver, nach 04.04
+   * LinkedIn: Geza und Oliver, nach 11.04
 
 ### Credits
 
