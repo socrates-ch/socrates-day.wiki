@@ -26,6 +26,7 @@ As a note, at the conference in 2015, 14 people voted for a single-day, and 26 f
 ### Todo
  * Marker, Stifte, Paper, Klebezettel - Oliver
  * Mailings:
+   * Twitter SoCraTes Day: Geza, 26.03 
    * Coders Only Mailing List: Geza, 26.03
    * Twitter Coders Only: Geza, 29.03
    * Meetup Coders Only: Geza, 29.03
