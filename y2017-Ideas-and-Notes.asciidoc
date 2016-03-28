@@ -4,11 +4,11 @@
 |Name | max. participants| WLAN | min 4 rooms | big room | evening | 3 nights single/double | positive/negative | voting
 
 | https://www.kartause.ch/[Kartause Ittingen]
-| ?
-| ?
-| ?
+| 68 rooms
 | yes
-| ?
+| yes (25)
+| yes (7)
+| bowling, wine degustation, 
 | 298 / 255 CHF
 | ?
 | ?
