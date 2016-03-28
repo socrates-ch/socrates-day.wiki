@@ -3,6 +3,10 @@
 * Kartause Ittingen ( https://www.kartause.ch/ )
   * enough space 
   * ~100 CHF per day
+* https://de.wikipedia.org/wiki/Hotel_Bregaglia
+  * very special place
+  * a lot to organize  
+  * far away from Zurich
 * Haus Randa http://www.hausranda.ch/ Valis, near Zermatt, 
   * low budget (25 CHF without food)
   * computer infrastructure should be fine, because the KDE Developers having an annual meeting for several days there
