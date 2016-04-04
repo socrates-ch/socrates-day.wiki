@@ -1,0 +1,31 @@
+.The Schedule
+|===
+|Time |Left Big Room | Right Big Room | Room 3
+
+|09:00 - 09:45
+|example workshop 
+|example presentation
+
+|10:00 - 10:45
+|example workshop 
+|example presentation
+
+|11:00 - 11:45
+|example workshop 
+|example presentation
+
+
+3+| lunch break
+
+|13:00 - 13:45
+|example workshop 
+|example presentation
+
+|14:00 - 14:45
+|example workshop 
+|example presentation
+
+|15:00 - 15:45
+|example workshop 
+|example presentation
+|===
