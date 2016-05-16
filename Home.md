@@ -4,6 +4,9 @@ Welcome to the [SoCraTes Day Switzerland](http://socrates-day.ch) wiki!
 
 [Schedule](http://socrates-day.ch/wp-content/uploads/SoCraTesDay-Agenda.pdf)
 
+#### Hashtag
+**[#SoCraTesCH](https://twitter.com/hashtag/socratesch)** or **[#socratesCH](https://twitter.com/hashtag/socratesch)** or **[#socratesch](https://twitter.com/hashtag/socratesch)**
+
 ### Conference
 
 * **[[Location]]**: Where to park? Which public transport station?
@@ -13,7 +16,6 @@ Welcome to the [SoCraTes Day Switzerland](http://socrates-day.ch) wiki!
 * **[[Law and Rules]]**: what to do and why, how to learn and contribute
 * **[Code of Conduct](http://confcodeofconduct.com/)**: rules on how to behave at the conference
 * **[Chatham House Rule](http://www.chathamhouse.org/about/chatham-house-rule)**: providing anonymity and encouraging openness
-* **Hashtag:** [#SoCraTesCH](https://twitter.com/hashtag/socratesch) or [#socratesCH](https://twitter.com/hashtag/socratesch)
 
 ### Contacts
 
