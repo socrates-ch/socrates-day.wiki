@@ -5,7 +5,7 @@ Welcome to the [SoCraTes Day Switzerland](http://socrates-day.ch) wiki!
 [Schedule](http://socrates-day.ch/wp-content/uploads/SoCraTesDay-Agenda.pdf)
 
 #### Hashtag
-**[#SoCraTesCH](https://twitter.com/hashtag/socratesch)** or **[#socratesCH](https://twitter.com/hashtag/socratesch)** or **[#socratesch](https://twitter.com/hashtag/socratesch)**
+**[#SoCraTesCH](https://twitter.com/hashtag/socratesch)** or **[#socratesCH](https://twitter.com/hashtag/socratesch)**
 
 ### Conference
 
