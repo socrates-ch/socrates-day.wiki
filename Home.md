@@ -4,16 +4,6 @@ Welcome to the [SoCraTes Day Switzerland](http://socrates-day.ch) wiki!
 
 [Schedule](http://socrates-day.ch/wp-content/uploads/SoCraTesDay-Agenda.pdf)
 
-### Contacts
-
-If you are interested in helping organise SoCraTes Switzerland 2016, contact us:
-
-* [@SoCraTesDay_CH](https://twitter.com/SoCraTesDay_CH)
-* Geza Mihala: [@infinitary](https://twitter.com/infinitary), +41 (0) 76 234 25 44
-* Oliver Nautsch: [@ollispieps](https://twitter.com/ollispieps), +41 (0) 79 415 18 40
-
-As a note, at the conference in 2015, 14 people voted for a single-day, and 26 for a three-day conference. However, a three day event needs a lot more preparation, so we opted for a single day event in the second year as well. As for 2017, we're considering our options, do let us know what you think and feel free to join us and help organising.
-
 ### Conference
 
 * **[[Location]]**: Where to park? Which public transport station?
@@ -24,6 +14,16 @@ As a note, at the conference in 2015, 14 people voted for a single-day, and 26 f
 * **[Code of Conduct](http://confcodeofconduct.com/)**: rules on how to behave at the conference
 * **[Chatham House Rule](http://www.chathamhouse.org/about/chatham-house-rule)**: providing anonymity and encouraging openness
 * **Hashtag:** [#SoCraTesCH](https://twitter.com/hashtag/socratesch) or [#socratesCH](https://twitter.com/hashtag/socratesch)
+
+### Contacts
+
+You can find us at:
+
+* [@SoCraTesDay_CH](https://twitter.com/SoCraTesDay_CH)
+* Geza Mihala: [@infinitary](https://twitter.com/infinitary), +41 (0) 76 234 25 44
+* Oliver Nautsch: [@ollispieps](https://twitter.com/ollispieps), +41 (0) 79 415 18 40
+
+As a note, at the conference in 2015, 14 people voted for a single-day, and 26 for a three-day conference. However, a three day event needs a lot more preparation, so we opted for a single day event in the second year as well. As for 2017, we're considering our options, do let us know what you think and feel free to join us and help organising.
 
 ### Todo
  * Marker, Stifte, Paper, Klebezettel - Oliver
