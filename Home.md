@@ -23,7 +23,7 @@ As a note, at the conference in 2015, 14 people voted for a single-day, and 26 f
 * **[[Law and Rules]]**: what to do and why, how to learn and contribute
 * **[Code of Conduct](http://confcodeofconduct.com/)**: rules on how to behave at the conference
 * **[Chatham House Rule](http://www.chathamhouse.org/about/chatham-house-rule)**: providing anonymity and encouraging openness
-* **Hashtag:** [#socratesday_ch](https://twitter.com/hashtag/socratesday_ch) (case-insensitive)
+* **Hashtag:** [#SoCraTesCH](https://twitter.com/hashtag/socratesch) or [#socratesCH](https://twitter.com/hashtag/socratesch)
 
 ### Todo
  * Marker, Stifte, Paper, Klebezettel - Oliver
