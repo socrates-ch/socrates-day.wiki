@@ -1,11 +1,10 @@
-Welcome to the [SoCraTes Day Switzerland](http://socrates-day.ch) wiki!
+### Welcome to the [SoCraTes Day Switzerland](http://socrates-day.ch) wiki!
 
 **Tuesday, 17th May 2016**, [[Digicomp Academy AG, Limmatstrasse 50, Zürich|Location]]
 
-[Schedule](http://socrates-day.ch/wp-content/uploads/SoCraTesDay-Agenda.pdf)
+**Agenda**: [PDF](http://socrates-day.ch/wp-content/uploads/SoCraTesDay-Agenda.pdf)
 
-#### Hashtag
-**[#SoCraTesCH](https://twitter.com/hashtag/socratesch)** or **[#socratesCH](https://twitter.com/hashtag/socratesch)**
+**Hashtag**: **[#SoCraTesCH](https://twitter.com/hashtag/socratesch)** or **[#socratesCH](https://twitter.com/hashtag/socratesch)**
 
 ### Conference
 
