@@ -11,7 +11,7 @@
 * **[[Location]]**: Where to park? Which public transport station?
 * **[[whoami]]**: Attending? Feel free to introduce yourself.
 * **[[Session Incubation]]**: come up with cool ideas for the conference
-* **[[Blog Posts and Pictures]]**: please link your blog posts, image libraries here
+* **[[Blog Posts and Photos]]**: please link your blog posts, image libraries here
 * **[[Law and Rules]]**: what to do and why, how to learn and contribute
 * **[Code of Conduct](http://confcodeofconduct.com/)**: rules on how to behave at the conference
 * **[Chatham House Rule](http://www.chathamhouse.org/about/chatham-house-rule)**: providing anonymity and encouraging openness
