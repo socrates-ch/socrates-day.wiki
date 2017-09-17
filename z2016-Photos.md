@@ -1,7 +1,4 @@
 # SoCraTes Day Switzerland 2016
-## Blog Posts
- * one
- * two
 
 ## Photos
  * ![](http://socrates-day.ch/wp-content/uploads/2016-01.jpg)
