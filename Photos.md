@@ -8,3 +8,12 @@
 ![](http://socrates-day.ch/wp-content/uploads/2017-4.jpg)
 ![](http://socrates-day.ch/wp-content/uploads/2017-5.jpg)
 
+![](http://socrates-day.ch/wp-content/uploads/socrates-day-2017-p1.jpg.jpg)
+![](http://socrates-day.ch/wp-content/uploads/socrates-day-2017-p1.jpg.jpg)
+![](http://socrates-day.ch/wp-content/uploads/socrates-day-2017-p1.jpg.jpg)
+![](http://socrates-day.ch/wp-content/uploads/socrates-day-2017-p1.jpg.jpg)
+![](http://socrates-day.ch/wp-content/uploads/socrates-day-2017-p1.jpg.jpg)
+![](http://socrates-day.ch/wp-content/uploads/socrates-day-2017-p1.jpg.jpg)
+![](http://socrates-day.ch/wp-content/uploads/socrates-day-2017-p1.jpg.jpg)
+![](http://socrates-day.ch/wp-content/uploads/socrates-day-2017-p1.jpg.jpg)
+
