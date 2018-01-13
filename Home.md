@@ -7,8 +7,8 @@
 
 * find location - Oliver, in progress
   * @Singsalad via Slack angefragt
-  * @dkoller82 via Twitter angefragt
-** 
+  * @dkoller82 via Twitter angefragt -> Erich fragen
+  * Simone von netceterea via email angefragt
 * find sponsors
 * org food/drinks
 * write announcement
