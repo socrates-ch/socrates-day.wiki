@@ -3,13 +3,17 @@
 * Date: Fall 2018
 * Location: ? - somewhere in Zurich
 
-# TODO
+## TODO
 
 * find location - Oliver, in progress
 * find sponsors
 * org food/drinks
 * write announcement
 * ...
+
+## Conference 
+
+...
 
 ## Contact
 
