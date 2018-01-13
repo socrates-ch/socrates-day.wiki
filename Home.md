@@ -6,9 +6,13 @@
 ## TODO
 
 * find location - Oliver, in progress
-  * @Singsalad via Slack angefragt
-  * @dkoller82 via Twitter angefragt -> Erich fragen
-  * Simone von netceterea via email angefragt
+  * siroop
+    * @Singsalad via Slack angefragt, 2018-01-13
+  * ergon 
+    * @dkoller82 via Twitter angefragt -> 
+    * Erich via Email angefragt, 2018-01-13
+  * netcetera
+    * Simone via email angefragt, 2018-01-13
 * find sponsors
 * org food/drinks
 * write announcement
