@@ -3,7 +3,15 @@
 * Date: Fall 2018
 * Location: ? - somewhere in Zurich
 
-# Contact
+# TODO
+
+* find location - Oliver, in progress
+* find sponsors
+* org food/drinks
+* write announcement
+* ...
+
+## Contact
 
 In case of any problems, please contact the organisers:
 
