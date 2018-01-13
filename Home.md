@@ -2,3 +2,13 @@
 
 * Date: Fall 2018
 * Location: ? - somewhere in Zurich
+
+# Contact
+
+In case of any problems, please contact the organisers:
+
+Twitter: [@SoCraTesDay_CH](https://twitter.com/SoCraTesDay_CH)
+
+**You can also reach them on their individual Twitter handles
+* [Geza Mihala](https://twitter.com/infinitary)
+* [Oliver Nautsch](https://twitter.com/ollispieps) - Phone: +41 (0) 79 415 18 40
