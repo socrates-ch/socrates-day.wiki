@@ -6,8 +6,8 @@
 ## TODO
 
 * find location - Oliver, in progress
-** @Singsalad via Slack angefragt
-** @dkoller82 via Twitter angefragt
+  * @Singsalad via Slack angefragt
+  * @dkoller82 via Twitter angefragt
 ** 
 * find sponsors
 * org food/drinks
