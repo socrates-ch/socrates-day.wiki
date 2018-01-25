@@ -1,18 +1,11 @@
 # SoCraTes Day 2018 Zürich
 
 * Date: Fall 2018
-* Location: ? - somewhere in Zurich
+* Location: Ergon Informatik AG · Merkurstrasse 43 · 8032 Zürich
+  * siroop sayed yes as well, very kind, I will talk with Franzi and the people there about 2019
 
 ## TODO
 
-* find location - Oliver, in progress
-  * siroop
-    * @Singsalad via Slack angefragt, 2018-01-13
-  * ergon 
-    * @dkoller82 via Twitter angefragt -> 
-    * Erich via Email angefragt, 2018-01-13
-  * netcetera
-    * Simone via email angefragt, 2018-01-13
 * find sponsors
 * org food/drinks
 * write announcement
