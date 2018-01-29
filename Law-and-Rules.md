@@ -1,8 +1,4 @@
-### Law of two feet
-
-Go to a place where you can learn or share.
-
-### Rules
+### "Rules"
 
 - Bumblebees and Butterflies - Go, sit, join, walk away... from one session to another, every time. 
 - Law of 2 Feet - Go to a place where you can learn or share.
