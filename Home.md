@@ -1,7 +1,7 @@
 # SoCraTes Day 2018 Zürich
 
 * Date and Time: **08:30 - 17:30 · Friday, 21 September 2018**
-* Location: **[Ergon Informatik AG](ergon.ch)** · [Merkurstrasse 43, 8032 Zürich](map.search.ch/Z%C3%BCrich,Merkurstr.43)
+* Location: **[Ergon Informatik AG](https://ergon.ch)** · [Merkurstrasse 43, 8032 Zürich](https://map.search.ch/Z%C3%BCrich,Merkurstr.43)
 * Website and Tickets: **[socrates-day.ch](http://socrates-day.ch)**
 
 ## (Un)Conference
