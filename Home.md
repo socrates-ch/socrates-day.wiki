@@ -6,7 +6,7 @@
 
 ## (Un)Conference
 
-* **[Code of Conduct](http://confcodeofconduct.com)**: rules on how to behave at the conference
+* **[Code of Conduct](http://confcodeofconduct.com)**: some rules on how to behave at the (un)conference
 * **[Chatham House Rule](http://www.chathamhouse.org/about/chatham-house-rule)**: providing anonymity and encouraging openness
 * **[[Session Incubation]]**: add your ideas to discuss or to work on
 
