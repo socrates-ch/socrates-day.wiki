@@ -1,11 +1,12 @@
 # SoCraTes Day 2018 Zürich
 
 * Date: Friday, 21 September 2018
-* Location: Ergon Informatik AG · Merkurstrasse 43 · 8032 Zürich
+* Location: **[https://ergon.ch](Ergon Informatik AG)** · [https://map.search.ch/Z%C3%BCrich,Merkurstr.43](Merkurstrasse 43 · 8032 Zürich)
+* Website and Tickets: **[socrates-day.ch](http://socrates-day.ch)**
 
 ## (Un)Conference
 
-* **[Code of Conduct](http://confcodeofconduct.com/)**: rules on how to behave at the conference
+* **[Code of Conduct](http://confcodeofconduct.com)**: rules on how to behave at the conference
 * **[Chatham House Rule](http://www.chathamhouse.org/about/chatham-house-rule)**: providing anonymity and encouraging openness
 * **[[Session Incubation]]**: add your ideas to discuss or to work on
 
@@ -18,7 +19,7 @@
 
 ## Contact
 
-Twitter: [@SoCraTesDay_CH](https://twitter.com/SoCraTesDay_CH), hashtag #SoCraTesZurich
+Twitter: **[@SoCraTesDay_CH](https://twitter.com/SoCraTesDay_CH)**, hashtag **#SoCraTesZurich**
 
 In case of any problems, please contact the organisers:
 
