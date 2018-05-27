@@ -8,7 +8,7 @@
 
 * **[Code of Conduct](http://confcodeofconduct.com)**: some rules on how to behave at the (un)conference
 * **[Chatham House Rule](http://www.chathamhouse.org/about/chatham-house-rule)**: providing anonymity and encouraging openness
-* **[[Session Incubation]]**: add your ideas here you'd like to discuss or work on
+* **[[Session Incubation]]**: for the ideas you'd like to discuss or work on
 
 ## "Rules"
 
