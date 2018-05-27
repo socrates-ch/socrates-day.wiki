@@ -3,6 +3,12 @@
 * Date: Friday, 21 September 2018
 * Location: Ergon Informatik AG · Merkurstrasse 43 · 8032 Zürich
 
+## (Un)Conference
+
+* **[Code of Conduct](http://confcodeofconduct.com/)**: rules on how to behave at the conference
+* **[Chatham House Rule](http://www.chathamhouse.org/about/chatham-house-rule)**: providing anonymity and encouraging openness
+* **[[Session Incubation]]**: add your ideas to discuss or to work on
+
 ## "Rules"
 
 - Bumblebees and Butterflies - Learn, contribute or walk away.
