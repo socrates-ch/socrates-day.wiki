@@ -17,6 +17,10 @@
 - Whoever comes are the right people.
 - It starts when it starts. When it's over it's over.
 
+
+## Notes from the session
+- Session: [Cutting Legacy Code Quickly]
+
 ## Contact
 
 Twitter: **[@SoCraTesDay_CH](https://twitter.com/SoCraTesDay_CH)**, hashtag **#SoCraTesZurich**
