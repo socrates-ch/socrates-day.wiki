@@ -19,7 +19,7 @@
 
 
 ## Notes from the session
-- Session: [Cutting Legacy Code Quickly]
+- Session: [Cutting Legacy Code Quickly](https://github.com/socrates-ch/socrates-day/wiki/Cutting-Legacy-Code-Quickly)
 
 ## Contact
 
