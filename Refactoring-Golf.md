@@ -22,3 +22,7 @@ These are the best known scores, achieved using IntelliJ:
 | 5    | 10         |
 | 6    | 7          |
 
+## Links and Credits
+
+- see https://github.com/daviddenton/refactoring-golf
+- inspired by [https://github.com/ivanmoore](@ivanmoore's) session at SoCraTes UK 2018
