@@ -20,7 +20,7 @@
 
 ## Notes from the sessions
 
-- Session: [Cutting Legacy Code Quickly](z2018---Notes-Cutting-Legacy-Code-Quickly)
+- Session: [Cutting Legacy Code Quickly](z2018-notes-Cutting-Legacy-Code-Quickly)
 - Session: [How to structure a monolith](z2018-notes-How-to-structure-a-monolith)
 - Session: [Refactoring Golf](z2018-notes-Refactoring-Golf)
 - Session: [Introduction to Wardley Maps](z2018-notes-Introduction-to-Wardley-Maps)
