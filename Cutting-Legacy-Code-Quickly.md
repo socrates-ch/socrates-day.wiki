@@ -30,3 +30,7 @@ Key: lower case means low risk.
 ## Provable Refactorings
 A collection of refactoring recipes that are provably safe. They never accidentally introduce nor fix a bug, including one that you don't know exists. They maintain all behavior, including unknown or unspecified behavior. To accomplish this, each recipe is concrete and language-specific.
 * Provable Refactorings: [https://github.com/InnovatingTeams/provable-refactorings](https://github.com/InnovatingTeams/provable-refactorings)
+
+## Branch Normalisation
+
+this may be a new thing, we created it on the session and we have to write it down :)
