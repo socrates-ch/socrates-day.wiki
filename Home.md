@@ -22,7 +22,7 @@
 
 - Session: [Cutting Legacy Code Quickly](z2018---Notes-Cutting-Legacy-Code-Quickly)
 - Session: [How to structure a monolith](z2018-notes-How-to-structure-a-monolith)
-- Session: [Refactoring Golf](Refactoring-Golf)
+- Session: [Refactoring Golf](z2018-notes-Refactoring-Golf)
 - Session: [Introduction to Wardley Maps](Introduction-to-Wardley-Maps)
 
 ## Contact
