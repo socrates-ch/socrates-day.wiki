@@ -21,7 +21,7 @@
 ## Notes from the sessions
 
 - Session: [Cutting Legacy Code Quickly](z2018---Notes-Cutting-Legacy-Code-Quickly)
-- Session: [How to structure a monolith](How-to-structure-a-monolith)
+- Session: [How to structure a monolith](z2018-notes-How-to-structure-a-monolith)
 - Session: [Refactoring Golf](Refactoring-Golf)
 - Session: [Introduction to Wardley Maps](Introduction-to-Wardley-Maps)
 
