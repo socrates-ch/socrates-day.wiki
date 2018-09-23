@@ -18,7 +18,9 @@
 - It starts when it starts. When it's over it's over.
 
 
-## Notes from the session
+## Notes from the sessions
+
+- [Sessions](Sessions)
 - Session: [Cutting Legacy Code Quickly](https://github.com/socrates-ch/socrates-day/wiki/Cutting-Legacy-Code-Quickly)
 - Session: [How to structure a monolith](How-to-structure-a-monolith)
 - Session: [Refactoring Golf](Refactoring-Golf)
