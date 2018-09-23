@@ -58,6 +58,8 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 # <a name="How-to-structure-a-monolith"><a> How to structure a monolith
 
+Stephan Classen
+
 For inspiration you can watch the following videos.
 Be aware that they only open the door to a new rabbit hole.
 Remember the devils always hides in the details.
