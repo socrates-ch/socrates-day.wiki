@@ -1,3 +1,5 @@
+[@ollispieps](https://twitter.com/ollispieps), [@crashtester](https://twitter.com/crashtester)
+
 ## Refactoring Kata examples
 Good examples to practice your skills can be found on Github:
 * [GildedRose Kata @ GitHub](https://github.com/circleci/gilded-rose-kata)
