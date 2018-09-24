@@ -38,4 +38,4 @@ A collection of refactoring recipes that are provably safe. They never accidenta
 
 ## Branch Normalisation
 
-[@crashtester](https://twitter.com/crashtester) came with the name for what [@LlewellynFalco](https://twitter.com/LlewellynFalco) showed us at [Coders Only](https://www.meetup.com/coders-only-zurich/events/254037965/).
+[@crashtester](https://twitter.com/crashtester) came with the name "Branch Normalisation" for what [@LlewellynFalco](https://twitter.com/LlewellynFalco) showed us at [Coders Only](https://www.meetup.com/coders-only-zurich/events/254037965/).
