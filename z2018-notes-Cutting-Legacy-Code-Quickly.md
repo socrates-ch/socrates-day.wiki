@@ -9,6 +9,7 @@ Good examples to practice your skills can be found on Github:
 * [Approvals Project @ GitHub](https://github.com/approvals)
 * [ApprovalTests.Java](https://github.com/approvals/ApprovalTests.Java) 
 * Video: [Using ApprovalTests in Java](https://www.youtube.com/watch?v=Pjroyrh_gNY&list=PLFBA98F47156EFAA9&index=2)
+* Video: [Arlo's Talk at Craft Conf 2018](https://www.ustream.tv/recorded/114862163)
 
 ## Clear commit messages
 Arlo's Commit Notation: [https://github.com/RefactoringCombos/ArlosCommitNotation](https://github.com/RefactoringCombos/ArlosCommitNotation)
