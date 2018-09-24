@@ -1,3 +1,5 @@
+Based on the workshop at [Coders Only](https://www.meetup.com/coders-only-zurich/events/254037965/) by [@LlewellynFalco](https://twitter.com/LlewellynFalco)
+
 [@ollispieps](https://twitter.com/ollispieps), [@crashtester](https://twitter.com/crashtester)
 
 ## Refactoring Kata examples
@@ -6,6 +8,7 @@ Good examples to practice your skills can be found on Github:
 * [GildedRose Refactoring Kata @ GitHub](https://github.com/emilybache/GildedRose-Refactoring-Kata)
 
 ## Approvals Testing
+
 * [Approvals Project @ GitHub](https://github.com/approvals)
 * [ApprovalTests.Java](https://github.com/approvals/ApprovalTests.Java) 
 * Video: [Using ApprovalTests in Java](https://www.youtube.com/watch?v=Pjroyrh_gNY&list=PLFBA98F47156EFAA9&index=2)
