@@ -1,6 +1,6 @@
-# SoCraTes Day 2018 Zürich
+# SoCraTes Day 2019 Zürich
 
-* Date and Time: **08:30 - 17:30 · Friday, 21 September 2018**
+* Date and Time: **08:30 - 17:30 · Friday, 13 September 2019**
 * Location: **[Ergon Informatik AG](https://ergon.ch)** · [Merkurstrasse 43, 8032 Zürich](https://map.search.ch/Z%C3%BCrich,Merkurstr.43)
 * Website and Tickets: **[socrates-day.ch](http://socrates-day.ch)**
 
@@ -20,11 +20,7 @@
 
 ## Notes from the sessions
 
-- Session: [Cutting Legacy Code Quickly](z2018-notes-Cutting-Legacy-Code-Quickly)
-- Session: [How to structure a monolith](z2018-notes-How-to-structure-a-monolith)
-- Session: [Refactoring Golf](z2018-notes-Refactoring-Golf)
-- Session: [Introduction to Wardley Maps](z2018-notes-Introduction-to-Wardley-Maps)
-- Session: Human Communication based on the work of Virginia Satir
+- Session: <fill in>
 
 ## Contact
 
