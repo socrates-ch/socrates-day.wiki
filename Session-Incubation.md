@@ -6,9 +6,11 @@ Note: the last two years session incubation happens mainly onsite and previous y
 
 ### Value at Customer (Simulation) 
 
-*Hosted by [Oliver Nautsch](https://twitter.com/ollispieps)* (same as in [UK](https://github.com/lscc/socrates-uk/wiki/Value-at-Customer-(Simulation) done by [Maaret](https://twitter.com/maaretp) )
+This is a simulation of a production chain delivering products to a customer. There are the production team, a consultant and the customer. The goal is to increase the value of the deliveries.
 
-This is a simulation of a production chain to a customer. There are employees, a consultant and the customer. The goal is to increase the value of the deliveries.
+* idea from [Maaret](https://twitter.com/maaretp) @ [SoCraTesUK](https://github.com/lscc/socrates-uk/wiki/Value-at-Customer-(Simulation))
+* Hosted by [Oliver Nautsch](https://twitter.com/ollispieps)*
+* min 4 participants
 
 **Interested:** [A Pretty Cool Person](https://twitter.com/aprettycoolperson), [And Another](https://twitter.com/andanother)
 
