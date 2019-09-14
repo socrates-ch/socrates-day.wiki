@@ -3,7 +3,7 @@ The session was about implementing Uncle Bob's *Clean Architecture* as close as 
 * **Slides:** https://1drv.ms/p/s!Ahj5CGHRMZaf6kHQv6Gx9nIUf4WM?e=4IHTii
 * **Repo:** https://github.com/mduu/tauchbolde
 
-Starting pointers in source-code:
+## Starting pointers in source-code
 
 Sample 1: **Write-Usecase without a presenter but with some business-logic**
    - Controller: https://github.com/mduu/tauchbolde/tree/develop/src/Tauchbolde.Web/Controllers/LogbookController.cs > Publish()
@@ -24,7 +24,7 @@ Regarding **"screaming architecture"**: you can quickly see the applications use
    - Event-Module: https://github.com/mduu/tauchbolde/tree/develop/src/Tauchbolde.Application/UseCases/Event
    - Logbook-Module: https://github.com/mduu/tauchbolde/tree/develop/src/Tauchbolde.Application/UseCases/Logbook
 
-# Tech-Stack
+## Tech-Stack
 
 I used the following tech in the session and code:
 
@@ -40,6 +40,8 @@ I used the following tech in the session and code:
 *** Fake It Easy
 *** Fluent Assertions
 *** ApprovalTest.Net
+
+## Live System(s)
 
 The live version is fully hosted on Azure including:
 
