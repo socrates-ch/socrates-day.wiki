@@ -20,6 +20,7 @@
 
 ## Notes from the sessions
 
+- Session: [[Combine 'Clean Architecture' and 'Domain Driven Design' (in ASP.Net MVC Core)]]
 - Session: <fill in>
 
 ## Contact
