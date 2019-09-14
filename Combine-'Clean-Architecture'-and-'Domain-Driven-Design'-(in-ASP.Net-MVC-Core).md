@@ -1,4 +1,4 @@
-The session was about implementing Uncle Bob's *Clean Architecture* as close as possible and combine it with some *Domain Driven Design* sugar (not that much yet). All done in a MVC web-application with server-side rendering what does things like using presenters make a little cumbersome.
+The session was about implementing Uncle Bob's *Clean Architecture* as close as possible and combine it with some *Domain Driven Design* sugar (not that much yet). All done in a MVC web-application with server-side rendering what makes things like *presenters* a little cumbersome.
 
 * **Slides:** https://1drv.ms/p/s!Ahj5CGHRMZaf6kHQv6Gx9nIUf4WM?e=4IHTii
 * **Repo:** https://github.com/mduu/tauchbolde
