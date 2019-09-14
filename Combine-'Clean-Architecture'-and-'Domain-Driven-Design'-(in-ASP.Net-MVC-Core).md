@@ -1,0 +1,25 @@
+The session was about implementing Uncle Bob's *Clean Architecture* as close as possible and combine it with some *Domain Driven Design* sugar (not that much yet). All done in a MVC web-application with server-side rendering what does things like using presenters make a little cumbersome.
+
+* **Slides:** https://1drv.ms/p/s!Ahj5CGHRMZaf6kHQv6Gx9nIUf4WM?e=4IHTii
+* **Repo:** https://github.com/mduu/tauchbolde
+
+Starting pointers in source-code:
+
+Sample 1: **Write-Usecase without a presenter but with some business-logic**
+   - Controller: https://github.com/mduu/tauchbolde/tree/develop/src/Tauchbolde.Web/Controllers/LogbookController.cs > Publish()
+   - Interactor: https://github.com/mduu/tauchbolde/tree/develop/src/Tauchbolde.Application/UseCases/Logbook/PublishUseCase/PublishLogbookEntryInteractor.cs
+   - Domain-Object: https://github.com/mduu/tauchbolde/tree/develop/src/Tauchbolde.Domain/Entities/LogbookEntry.cs > Publish()
+   - Domain-Event: https://github.com/mduu/tauchbolde/blob/develop/src/Tauchbolde.Domain/Events/LogbookEntry/LogbookEntryPublishedEvent.cs
+   - Policies: https://github.com/mduu/tauchbolde/tree/develop/src/Tauchbolde.Application/Policies/Logbook/LogbookEntryPublished
+
+Sample 2: **Getting a logbook entry's detail screen using use-case interactor, output-port, output, presenter & view-model**
+   - Controller: https://github.com/mduu/tauchbolde/tree/develop/src/Tauchbolde.Web/Controllers/LogbookController.cs > Detail()
+   - Interactor: https://github.com/mduu/tauchbolde/blob/develop/src/Tauchbolde.Application/UseCases/Logbook/GetDetailsUseCase/GetLogbookEntryDetailsInteractor.cs
+   - Interactor Output-Port: https://github.com/mduu/tauchbolde/blob/develop/src/Tauchbolde.Application/UseCases/Logbook/GetDetailsUseCase/ILogbookDetailOutputPort.cs
+   - Interactor Output: https://github.com/mduu/tauchbolde/blob/develop/src/Tauchbolde.Application/UseCases/Logbook/GetDetailsUseCase/GetLogbookEntryDetailOutput.cs
+   - Presenter: https://github.com/mduu/tauchbolde/blob/develop/src/Tauchbolde.InterfaceAdapters/Logbook/Details/MvcLogbookDetailsOutputPort.cs
+   - View-Model: https://github.com/mduu/tauchbolde/blob/develop/src/Tauchbolde.InterfaceAdapters/Logbook/Details/LogbookDetailViewModel.cs
+
+Regarding **"screaming architecture"**: you can quickly see the applications use-cases and therefore the applications right to exist:
+   - Event-Module: https://github.com/mduu/tauchbolde/tree/develop/src/Tauchbolde.Application/UseCases/Event
+   - Logbook-Module: https://github.com/mduu/tauchbolde/tree/develop/src/Tauchbolde.Application/UseCases/Logbook
