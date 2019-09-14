@@ -23,3 +23,32 @@ Sample 2: **Getting a logbook entry's detail screen using use-case interactor, o
 Regarding **"screaming architecture"**: you can quickly see the applications use-cases and therefore the applications right to exist:
    - Event-Module: https://github.com/mduu/tauchbolde/tree/develop/src/Tauchbolde.Application/UseCases/Event
    - Logbook-Module: https://github.com/mduu/tauchbolde/tree/develop/src/Tauchbolde.Application/UseCases/Logbook
+
+# Tech-Stack
+
+I used the following tech in the session and code:
+
+* .Net Core 2.2 on my Mac
+* ASP.Net MVC Core 2.2
+* C# 7 (latest)
+* Jetbrains Rider IDE
+* Libraries:
+** MediatR (in process message bus for requests and notifications)
+** Fluent Validator (used as MediatR pipeline behaviors to validate requests)
+** Unit-Testing:
+*** XUnit
+*** Fake It Easy
+*** Fluent Assertions
+*** ApprovalTest.Net
+
+The live version is fully hosted on Azure including:
+
+- Azure AppService (the core weg app)
+- Azure LogicApp (for triggering the email publication on a hourly base)
+- Azure Blob Storage (for storing image blobs)
+- Azure SQL Server (relational database)
+- Azure DevOps for build- and deployment automation
+- Azure Application Insights (for logging, telemetry and analytics)
+- Azure Portal Dashboards (for cost monitoring)
+
+I have two instances of the app: stage and testing. Always intersting (at least to me) what cloud stuff really costs: the monthly bill of this app is close to CHF 15.-
