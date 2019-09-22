@@ -2,6 +2,7 @@ The session was about implementing Uncle Bob's *Clean Architecture* as close as 
 
 * **Slides:** https://1drv.ms/p/s!Ahj5CGHRMZaf6kHQv6Gx9nIUf4WM?e=4IHTii
 * **Repo:** https://github.com/mduu/tauchbolde
+* **Blog-Serie:** https://marcduerst.com/2019/09/22/chapter-1-my-journey-in-clean-architecture-and-domain-driven-design/
 
 ## Starting pointers in source-code
 
