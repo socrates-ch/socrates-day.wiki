@@ -14,7 +14,7 @@
 
 ## "Rules"
 
-- Bumblebees and Butterflies - Learn, contribute or walk away.
+- Bumblebees and Butterflies - Learn, contribute or walk away. Switch the online session or create your own one... but communicate your own session at the main video conference chat
 - Law of 2 Feet - Go to a place where you can learn or share.
 - Whoever comes are the right people.
 - It starts when it starts. When it's over it's over.
