@@ -12,7 +12,7 @@
 * **[Chatham House Rule](http://www.chathamhouse.org/about/chatham-house-rule)**: providing anonymity and encouraging openness
 * **[[Session Incubation]]**: for the ideas you'd like to discuss or work on
 
-## "Rules"
+## "Rules during the day and sessions"
 
 - Bumblebees and Butterflies - Learn, contribute or walk away. Switch the online session or create your own one... but communicate your own session at the main video conference chat
 - Law of 2 Feet - Go to a place where you can learn or share.
