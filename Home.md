@@ -2,7 +2,7 @@
 
 * Date and Time: **Thursday, 17th September, 2020**
 * Location: ONLINE EVENT
-  * Video Conference System will open at 8:30
+  * Video Conference System will open at 8:30 (registered participants will receive an email with all the information)
   * Start at 9:00
 * Website and Tickets: **[socrates-day.ch](http://socrates-day.ch)**
 
