@@ -1,0 +1,33 @@
+# SoCraTes Day 2020 Zürich
+
+* Date and Time: **Thursday, 17th September, 2020**
+* Location: ONLINE EVENT
+* Website and Tickets: **[socrates-day.ch](http://socrates-day.ch)**
+
+## (Un)Conference
+
+* **[Code of Conduct](http://confcodeofconduct.com)**: some rules on how to behave at the (un)conference
+* **[Chatham House Rule](http://www.chathamhouse.org/about/chatham-house-rule)**: providing anonymity and encouraging openness
+* **[[Session Incubation]]**: for the ideas you'd like to discuss or work on
+
+## "Rules"
+
+- Bumblebees and Butterflies - Learn, contribute or walk away.
+- Law of 2 Feet - Go to a place where you can learn or share.
+- Whoever comes are the right people.
+- It starts when it starts. When it's over it's over.
+
+
+## Notes from the sessions
+
+- Session: [[Combine 'Clean Architecture' and 'Domain Driven Design' (in ASP.Net MVC Core)]]
+- Session: <fill in>
+
+## Contact
+
+Twitter: **[@SoCraTesDay_CH](https://twitter.com/SoCraTesDay_CH)**, hashtag **#SoCraTesZurich**
+
+In case of any problems, please contact the organisers:
+
+* Géza Mihala: [@infinitary](https://twitter.com/infinitary), +41 (0) 76 234 25 44
+* Oliver Nautsch: [@ollispieps](https://twitter.com/ollispieps), +41 (0) 79 415 18 40
