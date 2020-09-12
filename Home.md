@@ -21,7 +21,7 @@
 
 ## Marketplace
 
-The marketplace - where attendees propose topics and develop an agenda for breakout sessions - is held in a [Miro board](https://miro.com/app/board/o9J_kmpW-Fk=/). If you want to host a session in the SoCraTes Day Switzerland, you will need to [https://miro.com/signup/](create an account) and request edit permissions for the board.
+The marketplace - where attendees propose topics and develop an agenda for breakout sessions - is held in a [Miro board](https://miro.com/app/board/o9J_kmpW-Fk=/). If you want to host a session in the SoCraTes Day Switzerland, you will need to [create an account](https://miro.com/signup/) and request edit permissions for the board.
 
 ## Contact
 
