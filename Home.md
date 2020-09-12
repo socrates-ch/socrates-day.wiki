@@ -19,6 +19,10 @@
 - Whoever comes are the right people.
 - It starts when it starts. When it's over it's over.
 
+## Marketplace
+
+The marketplace - where attendees propose topics and develop an agenda for breakout sessions - is held in a [Miro board](https://miro.com/app/board/o9J_kmpW-Fk=/). If you want to host a session in the SoCraTes Day Switzerland, you will need to [https://miro.com/signup/](create an account) and request edit permissions for the board.
+
 ## Contact
 
 Twitter: **[@SoCraTesDay_CH](https://twitter.com/SoCraTesDay_CH)**, hashtag **#SoCraTesZurich**
@@ -30,4 +34,3 @@ In case of any problems, please contact the organisers directly
 * Pablo Vergés: [@escodebar1](https://twitter.com/escodebar1), +41 (0) 79 850 79 76
 
 ...or contact us via [discord](https://discord.gg/WrC5E8N).
-
