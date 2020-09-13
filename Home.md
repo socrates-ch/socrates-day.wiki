@@ -25,6 +25,10 @@ The marketplace - where attendees propose topics and develop an agenda for break
 
 To pitch the session efficiently the slots will first be filled with topics, then the topics will be pitched by the hosts of the sessions. The order of the pitch is given by the Miro board.
 
+## Sessions
+
+We prepared rooms (using Jitsi) for the sessions, where you can host your session and share your screen. If you need any further tooling for your session, we kindly ask you to prepare it before hand such the session runs smoothly.
+
 ## Contact
 
 Twitter: **[@SoCraTesDay_CH](https://twitter.com/SoCraTesDay_CH)**, hashtag **#SoCraTesZurich**
