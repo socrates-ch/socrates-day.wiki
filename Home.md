@@ -5,6 +5,8 @@
   * Zoom session opens at 08:00, event starts at 9:00
 * Location: ONLINE EVENT
 * Website and Tickets: **[socrates-day.ch](http://socrates-day.ch)**
+* Chat with us on [discord](https://discord.gg/WrC5E8N)
+
 
 ## (Un)Conference
 
