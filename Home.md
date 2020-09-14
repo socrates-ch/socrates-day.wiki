@@ -8,6 +8,8 @@
 
 ## (Un)Conference
 
+If you have never attended an unconference, here's a description of the [unconference format]().
+
 * **[Code of Conduct](Code-of-Conduct)**: some rules on how to behave at the (un)conference
 * **[Chatham House Rule](http://www.chathamhouse.org/about/chatham-house-rule)**: providing anonymity and encouraging openness
 * **[Session Incubation](https://discord.gg/YUrsPcK)**: Join our discord channel for the ideas you'd like to discuss or work on
