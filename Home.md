@@ -5,12 +5,9 @@
   * Zoom session opens at 08:00, event starts at 9:00
 * Location: ONLINE EVENT
 * Website and Tickets: **[socrates-day.ch](http://socrates-day.ch)**
-* Chat with us on [discord](https://discord.gg/WrC5E8N)
-
+* Chat with us on **[discord](https://discord.gg/WrC5E8N)**
 
 ## (Un)Conference
-
-If you have never attended an unconference, here's a description of the [unconference format]().
 
 * **[Code of Conduct](Code-of-Conduct)**: some rules on how to behave at the (un)conference
 * **[Chatham House Rule](http://www.chathamhouse.org/about/chatham-house-rule)**: providing anonymity and encouraging openness
