@@ -2,8 +2,8 @@
 
 * Date and Time: **Thursday, 17th September, 2020**
   * Video Conference System will open at 8:30 (registered participants will receive an email with all the information)
-  * Zoom session opens at 08:00, event starts at 9:00 (UTC/GMT +2 hours, Zurich)
-  * The conference ends around 17:00 o'clock (UTC/GMT +2 hours, Zurich). 
+  * Zoom session opens at 08:00, event starts at 9:00 (UTC/GMT +2 hours, Europe/Zurich)
+  * The conference ends around 17:00 o'clock (UTC/GMT +2 hours, Europe/Zurich). 
 * Location: ONLINE EVENT
 * Website and Tickets: **[socrates-day.ch](http://socrates-day.ch)**
 * Chat with us on **[discord](https://discord.gg/WrC5E8N)**
