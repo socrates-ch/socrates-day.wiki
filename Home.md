@@ -6,6 +6,7 @@
 * Location: ONLINE EVENT
 * Website and Tickets: **[socrates-day.ch](http://socrates-day.ch)**
 * Chat with us on **[discord](https://discord.gg/WrC5E8N)**
+* Take a look at the **[frequently asked questions](https://discord.gg/WbY5vfM)**
 
 ## (Un)Conference
 
