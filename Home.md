@@ -8,7 +8,7 @@
 * Website and Tickets: **[socrates-day.ch](http://socrates-day.ch)**
 * Chat with us on **[discord](https://discord.gg/WrC5E8N)**
 * Take a look at the **[frequently asked questions](https://discord.gg/WbY5vfM)** (also on discord)
-* Check out the market place on our [Miro board](https://miro.com/app/board/o9J_kmpW-Fk=/)
+* Check out the market place on our **[Miro board](https://miro.com/app/board/o9J_kmpW-Fk=/)**
 
 ## (Un)Conference
 
