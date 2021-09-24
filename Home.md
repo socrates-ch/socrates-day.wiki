@@ -7,7 +7,7 @@
 * Location: ONLINE EVENT
 * Website and Tickets: **[socrates-day.ch](http://socrates-day.ch)**
 * Take a look at the **frequently asked questions** (also on discord)
-* Check out the market place on our **Miro board**
+* Check out the market place on our **[Miro board](https://miro.com/app/board/o9J_lvoouq8=/)**
 * Beer at 18:00 in Zürich [Paddy Reilly's Zürich](https://paddys.ch/zurich/#)
 
 ## (Un)Conference
