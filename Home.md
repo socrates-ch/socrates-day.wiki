@@ -14,7 +14,6 @@
 
 * **[Code of Conduct](Code-of-Conduct)**: rules on how to behave at the (un)conference
 * **[Chatham House Rule](http://www.chathamhouse.org/about/chatham-house-rule)**: providing anonymity and encouraging openness
-* **Session Incubation**: Join our discord channel for the ideas you'd like to discuss or work on
 
 ## "Rules during the day and sessions"
 
