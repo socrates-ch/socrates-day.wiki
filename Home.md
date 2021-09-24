@@ -6,7 +6,6 @@
   * The conference ends around 17:00 o'clock (UTC/GMT +2 hours, Europe/Zurich). 
 * Location: ONLINE EVENT
 * Website and Tickets: **[socrates-day.ch](http://socrates-day.ch)**
-* Chat with us on **discord**
 * Take a look at the **frequently asked questions** (also on discord)
 * Check out the market place on our **Miro board**
 
