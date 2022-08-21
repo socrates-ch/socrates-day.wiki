@@ -1,6 +1,6 @@
-# SoCraTes Day 2021 Zürich
+# SoCraTes Day 2022 Zürich
 
-* Date and Time: **Thursday, 24th September, 2021**
+* Date and Time: **Friday, 16th September, 2022**
   * Video Conference System will open at 8:30 (registered participants will receive an email with all the information)
   * **Zoom session** opens at 08:00, event starts at 9:00 (UTC/GMT +2 hours, Europe/Zurich)
   * The conference ends around 17:00 o'clock (UTC/GMT +2 hours, Europe/Zurich). 
