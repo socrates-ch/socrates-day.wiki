@@ -22,7 +22,7 @@
 
 The marketplace - where attendees propose topics and develop an agenda for breakout sessions - is held in the main room at 09:00.
 
-To pitch the session efficiently the slots will first be filled with topics, then the topics will be pitched by the hosts of the sessions. The order of the pitch is given by the Miro board.
+To pitch the session efficiently the slots will first be filled with topics, then the topics will be pitched by the hosts of the sessions.
 
 ## Contact
 
