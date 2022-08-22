@@ -20,13 +20,9 @@
 
 ## Marketplace
 
-The marketplace - where attendees propose topics and develop an agenda for breakout sessions - is held in a Zoom session and a Miro board. If you want to host a session in the SoCraTes Day Switzerland, you will need to [create an account](https://miro.com/signup/) and request edit permissions for the board.
+The marketplace - where attendees propose topics and develop an agenda for breakout sessions - is held in the main room at 09:00.
 
 To pitch the session efficiently the slots will first be filled with topics, then the topics will be pitched by the hosts of the sessions. The order of the pitch is given by the Miro board.
-
-## Sessions
-
-We prepared rooms (using Jitsi) for the sessions, where you can host your session and share your screen. If you need any further tooling for your session, we kindly ask you to prepare it before hand such the session runs smoothly.
 
 ## Contact
 
