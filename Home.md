@@ -1,10 +1,7 @@
 # SoCraTes Day 2022 Zürich
 
 * Date and Time: **Friday, 16th September, 2022**
-  * Video Conference System will open at 8:30 (registered participants will receive an email with all the information)
-  * **Zoom session** opens at 08:00, event starts at 9:00 (UTC/GMT +2 hours, Europe/Zurich)
-  * The conference ends around 17:00 o'clock (UTC/GMT +2 hours, Europe/Zurich). 
-* Location: ONLINE EVENT
+* Location: IN PERSON EVENT - [Ergon Informatik AG, Merkurstrasse 43, 8032 Zürich|(https://www.openstreetmap.org/search?whereami=1&query=47.36730%2C8.55446)]
 * Website and Tickets: **[socrates-day.ch](http://socrates-day.ch)**
 * Take a look at the **frequently asked questions** (also on discord)
 * Check out the market place on our **[Miro board](https://miro.com/app/board/o9J_lvoouq8=/)**
