@@ -34,8 +34,6 @@ Twitter: **[@SoCraTesDay_CH](https://twitter.com/SoCraTesDay_CH)**, hashtag **#S
 
 In case of any problems, please contact the organisers directly
 
-* Géza Mihala: [@infinitary](https://twitter.com/infinitary), +41 (0) 76 234 25 44
 * Oliver Nautsch: [@ollispieps](https://twitter.com/ollispieps), +41 (0) 79 415 18 40
 * Pablo Vergés: [@escodebar1](https://twitter.com/escodebar1), +41 (0) 79 850 79 76
 
-...or contact us via discord.
