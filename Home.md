@@ -3,8 +3,7 @@
 * Date and Time: **Friday, 16th September, 2022**
 * Location: IN PERSON EVENT - [Ergon Informatik AG, Merkurstrasse 43, 8032 Zürich](https://www.openstreetmap.org/search?whereami=1&query=47.36730%2C8.55446)
 * Website and Tickets: **[socrates-day.ch](http://socrates-day.ch)**
-* Take a look at the **frequently asked questions** (also on discord)
-* Check out the market place on our **[Miro board](https://miro.com/app/board/o9J_lvoouq8=/)**
+* Take a look at the **frequently asked questions**
 * Beer at 18:00 in Zürich [Paddy Reilly's Zürich](https://paddys.ch/zurich/#)
 
 ## (Un)Conference
