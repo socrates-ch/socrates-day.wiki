@@ -1,6 +1,6 @@
-# SoCraTes Day 2022 Zürich
+# SoCraTes Day 2023 Zürich
 
-* Date and Time: **Friday, 16th September, 2022**
+* Date and Time: **Friday, 22th September, 2023**
 * Location: IN PERSON EVENT - [Ergon Informatik AG, Merkurstrasse 43, 8032 Zürich](https://www.openstreetmap.org/search?whereami=1&query=47.36730%2C8.55446)
 * Website and Tickets: **[socrates-day.ch](http://socrates-day.ch)**
 * Take a look at the **frequently asked questions**
